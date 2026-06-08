@@ -1,0 +1,20 @@
+### Login
+POST http://localhost:8080/api/inventory/auth/login
+Content-Type: application/json
+
+{
+  "username": "user1",
+  "password": "123456"
+}
+
+### My Summary
+GET http://localhost:8080/api/inventory/orders/my-summary
+Authorization: Bearer {{accessToken}}
+
+### Logout
+POST http://localhost:8080/api/inventory/auth/logout
+Authorization: Bearer {{accessToken}}
+
+### My Summary After Logout
+GET http://localhost:8080/api/inventory/orders/my-summary
+Authorization: Bearer {{accessToken}}
